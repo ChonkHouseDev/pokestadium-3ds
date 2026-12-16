@@ -1,7 +1,7 @@
 # Pokémon Stadium 3DS
 
-A native Nintendo 3DS port of Pokémon Stadium (N64, US 1.0), built from the
-[pret/pokestadium](https://github.com/pret/pokestadium) decompilation. It runs on an Old 3DS.
+A native Nintendo 3DS and Wii U port of Pokémon Stadium (N64, US 1.0), built from the
+[pret/pokestadium](https://github.com/pret/pokestadium) decompilation. It runs on an Old 3DS and on a Wii U with Aroma.
 
 **Website: [pokemon-stadium-3ds.netlify.app](https://pokemon-stadium-3ds.netlify.app/)**: what the port is,
 what you need and how to install it.
@@ -28,6 +28,28 @@ Notes:
   bottom screen. Pokémon Red, Blue and Yellow installed from the Virtual Console are found automatically.
 - Where the map had GB Tower there is an ONLINE sign. Online play is not available yet.
 - The game writes its log to `sdmc:/3ds/pokestadium/log.txt`.
+
+## Play it on Wii U
+
+You need a Wii U with Aroma and your own Pokémon Stadium cartridge (US 1.0) dumped to a `.z64` file.
+
+1. Download the Wii U patch (`pokestadium_v_<version>_wuhb.bps`) from
+   [Releases](https://github.com/ChonkHouseDev/pokestadium-3ds/releases/latest).
+2. Apply it to your `.z64` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), the same way as the
+   3DS patch.
+3. Rename the result to `pokestadium.wuhb` and copy it to `sd:/wiiu/apps/` on your Wii U SD. It shows up on the
+   Wii U Menu. Your ROM is inside the `.wuhb`, so nothing else has to be copied.
+
+On Wii U:
+
+- Up to 4 players: GamePad, Pro Controller and Classic Controller, in the order they connect.
+- The GamePad shows the 3DS bottom screen: Game Paks, team selection and the touch battle board.
+- Up to 4 Transfer Paks, one per player.
+- A 3DS can join the Wii U as a player through the consoles' own local wireless, with no Wi-Fi or router.
+- GB Tower runs on the Wii U.
+- The game keeps its save in `sd:/wiiu/apps/pokestadium/save.fla`.
+
+The Wii U source and how to build it are in the [`wiiu`](https://github.com/ChonkHouseDev/pokestadium-3ds/tree/wiiu) branch.
 
 ## Build from source
 
