@@ -1,6 +1,6 @@
-# Pokémon Stadium 3DS
+# Pokémon Stadium New 3DS
 
-This is the **3DS** branch. The project overview and the other branches are in [`main`](https://github.com/ChonkHouseDev/pokestadium-3ds).
+This is the **New 3DS** branch. It starts as a copy of the [`3ds`](https://github.com/ChonkHouseDev/pokestadium-3ds/tree/3ds) branch (the same `.cia` runs on Old and New 3DS today) and is where work only for New 3DS goes. The project overview and the other branches are in [`main`](https://github.com/ChonkHouseDev/pokestadium-3ds).
 
 A native Nintendo 3DS port of Pokémon Stadium (N64, US 1.0), built from the
 [pret/pokestadium](https://github.com/pret/pokestadium) decompilation. It runs on an Old 3DS.
